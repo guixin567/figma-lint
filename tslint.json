@@ -1,0 +1,44 @@
+{
+    "defaultSeverity": "error",
+    "extends": [
+        "tslint:recommended"
+    ],
+    "jsRules": {},
+    "rules": {
+        "ordered-imports": false,
+        "object-literal-sort-keys": false,
+        "member-ordering": false,
+        "await-promise": false,
+        "interface-name": false,
+        "quotemark": false,
+        "curly": false,
+        "member-access": [
+            true,
+            "no-public"
+        ],
+        "semicolon": false,
+        "no-trailing-whitespace": false,
+        "no-console": false,
+        "trailing-comma": false,
+        "arrow-parens": false,
+        "no-shadowed-variable": false,
+        "variable-name": false,
+        "object-literal-shorthand": false,
+        "max-line-length": false,
+        "no-bitwise": false,
+        "triple-equals": false,
+        "jsx-wrap-multiline": false,
+        "jsx-no-lambda": false,
+        "jsx-boolean-value": false,
+        "jsx-self-closing": false,
+        "non-arrow-functions": false,
+        "only-arrow-functions": false,
+        "prefer-const": false,
+        "no-string-literal": false,
+        "ban": false
+    },
+    "rulesDirectory": [],
+    "exclude": [
+        "node_modules/@types/node/ts4.8/test.d.ts"
+    ]
+}

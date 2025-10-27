@@ -1,0 +1,118 @@
+.empty-state-wrapper {
+  display: flex;
+  height: calc(100vh - 46px);
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.empty-state .button {
+  cursor: pointer;
+}
+
+.empty-state {
+  width: 100%;
+  position: relative;
+  z-index: 5;
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+  padding: var(--spacing-2xl) var(--spacing-xl);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  flex-direction: column;
+  background: var(--background-primary);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+}
+
+.background-wrapper {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.empty-state-background {
+  width: 100%;
+  height: 100%;
+}
+
+.empty-state__image {
+  height: 80px;
+  width: 80px;
+  margin-bottom: var(--spacing-xl);
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+}
+
+.empty-state__title {
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--text-primary);
+  text-align: center;
+  padding-bottom: var(--spacing-xl);
+  font-weight: 600;
+}
+
+.button-scan-page {
+  margin-top: var(--spacing-lg);
+}
+
+.preloader {
+  height: 100%;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+}
+
+.preloader-row {
+  margin: auto;
+}
+
+.preloader-circle {
+  display: inline-block;
+  height: 16px;
+  width: 16px;
+  border-radius: 16px;
+  background: var(--primary-color);
+  margin: 8px;
+  transform: scale(0.8);
+  opacity: 0.8;
+  transform-origin: center;
+}
+
+.success-message {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  text-align: center;
+  font-size: 13px;
+  padding: var(--spacing-2xl) 0;
+  margin: var(--spacing-lg);
+  margin-top: var(--spacing-md);
+  color: var(--text-secondary);
+}
+
+.success-shape {
+  background-color: var(--primary-color);
+  border-radius: 80px;
+  height: 64px;
+  width: 64px;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  margin-bottom: var(--spacing-xl);
+  margin-left: auto;
+  margin-right: auto;
+}
